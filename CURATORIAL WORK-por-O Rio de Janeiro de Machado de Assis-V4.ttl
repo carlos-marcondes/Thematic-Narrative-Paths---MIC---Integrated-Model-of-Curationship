@@ -28,6 +28,7 @@
   dct:subject "Machado de Assis";
   dct:publisher <https://ppggoc.eci.ufmg.br/>;
   cito:citation <https://doi.org/10.1590/1983-68212022153>;
+  dct:hasPart <http://exemplos.org/crr/Machado_Rio_Sequence>;
   dct:hasPart <http://exemplos.org/crr/Machado_Rio>;
   dct:hasPart <http://exemplos.org/crr/Machado_Slavery>;
   dct:hasPart <http://exemplos.org/crr/Machado_Memorias_postumas>;
@@ -35,6 +36,29 @@
   dct:hasPart <http://exemplos.org/crr/Memorias_postumas_novel_movie>;
   dct:hasPart <http://exemplos.org/crr/Machado_Letter_Abolition_slavery>;
   dct:hasPart <http://exemplos.org/crr/Letter_Abolition_slavery_Slavery_Brazil>.
+}
+
+{
+<http://exemplos.org/crr/Machado_Rio_Sequence>
+     rdf:type skos:OrderedCollection;
+     skos:prefLabel "Annotation order"@en;
+	 skos:memberList _:ann1.
+_:ann1 rdf:first <http://exemplos.org/crr/Machado_Slavery>;
+     rdf:rest _:ann2.
+_:ann2 rdf:first <http://exemplos.org/crr/Machado_Letter_Abolition_slavery>;
+     rdf:rest _:ann3.
+_:ann3 rdf:first <http://exemplos.org/crr/Letter_Abolition_Slavery_Brazil>;
+     rdf:rest _:ann4.
+_:ann4 rdf:first <http://exemplos.org/crr/Mass_Abolition_Slavery_Brazil_Machado>;
+     rdf:rest _:ann5.
+_:ann5 rdf:first <http://exemplos.org/crr/Machado_Dom_Casmurro>;
+     rdf:rest _:ann6.
+_:ann6 rdf:first <http://exemplos.org/crr/Machado_Memorias_postumas>;
+     rdf:rest _:ann7.
+_:ann7 rdf:first <http://exemplos.org/crr/Portinari_Memorias_postumas>;
+     rdf:rest _:ann8.
+_:ann8 rdf:first <http://exemplos.org/crr/Memorias_postumas_novel_movie>;
+     rdf:rest rdf:nil.
 }
 
 {
